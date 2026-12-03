@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tariq Ali | Computational Materials Science, Kookmin University</title>
+<meta name="description" content="Tariq Ali (GitHub: tariquetpeshawar), Computational Materials Science Lab, Kookmin University, Seoul. Phase-field modelling, diffusion, micro-elasticity and crystal plasticity codes in C and CUDA.">
+<meta name="author" content="Tariq Ali">
+<link rel="canonical" href="https://tariquetpeshawar.github.io/">
+<meta property="og:title" content="Tariq Ali | Computational Materials Science">
+<meta property="og:description" content="Phase-field, diffusion, elasticity and crystal-plasticity simulation codes, each validated against theory.">
+<meta property="og:url" content="https://tariquetpeshawar.github.io/">
+<meta property="og:type" content="profile">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Tariq Ali",
+ "alternateName":"tariquetpeshawar",
+ "affiliation":{"@type":"Organization","name":"Kookmin University","url":"https://cmsl.kookmin.ac.kr"},
+ "jobTitle":"Researcher, Computational Materials Science Lab",
+ "address":{"@type":"PostalAddress","addressLocality":"Seoul","addressCountry":"KR"},
+ "url":"https://tariquetpeshawar.github.io/",
+ "sameAs":["https://github.com/tariquetpeshawar"],
+ "knowsAbout":["phase-field modelling","Allen-Cahn","Cahn-Hilliard","grain growth","micro-elasticity","Eshelby inclusion","crystal plasticity","FFT spectral methods","CUDA"]}
+</script>
+<style>
+:root{--bg:#fbfbf9;--fg:#1d2329;--mut:#5b6670;--card:#ffffff;--line:#e3e6e8;--acc:#1f5f8b}
+@media (prefers-color-scheme:dark){:root{--bg:#14181c;--fg:#e8ecef;--mut:#9aa6b0;--card:#1c2227;--line:#2c343b;--acc:#7cb7e0}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.wrap{max-width:960px;margin:0 auto;padding:48px 20px 64px}
+h1{font-size:2.3rem;margin:0 0 4px;letter-spacing:-.01em}
+.sub{color:var(--mut);font-size:1.1rem;margin:0 0 18px}
+.links a{display:inline-block;margin:0 14px 8px 0;color:var(--acc);text-decoration:none;font-weight:600}
+.links a:hover{text-decoration:underline}
+h2{font-size:1.35rem;margin:44px 0 14px;padding-bottom:6px;border-bottom:1px solid var(--line)}
+p{margin:0 0 12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden;display:flex;flex-direction:column}
+.card img{width:100%;aspect-ratio:4/3;object-fit:cover;background:#fff}
+.card .body{padding:14px 16px 16px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card h3{margin:0;font-size:1.08rem}
+.card p{color:var(--mut);font-size:.95rem;margin:0}
+.card .res{font-size:.9rem;color:var(--fg)}
+.card a.btn{margin-top:auto;color:var(--acc);font-weight:600;text-decoration:none}
+ul.tags{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:8px}
+ul.tags li{border:1px solid var(--line);border-radius:999px;padding:3px 12px;font-size:.9rem;color:var(--mut)}
+footer{margin-top:48px;color:var(--mut);font-size:.9rem}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <h1>Tariq Ali</h1>
+  <p class="sub">Computational Materials Science Lab, School of Materials Science and Engineering, Kookmin University, Seoul</p>
+  <p class="links">
+    <a href="https://github.com/tariquetpeshawar">GitHub: tariquetpeshawar</a>
+    <a href="https://cmsl.kookmin.ac.kr">CMS Lab</a>
+  </p>
+
+  <h2>Research</h2>
+  <p>I develop simulation codes for microstructure evolution in materials: phase-field models
+  of phase separation and grain growth, Fourier-spectral solvers for elastic stresses around
+  precipitates, and coupled phase-field and crystal-plasticity models. Every code is checked
+  against an exact or analytical result before it is used.</p>
+  <ul class="tags">
+    <li>Phase field</li><li>Allen–Cahn / Cahn–Hilliard</li><li>Grain growth</li>
+    <li>Micro-elasticity</li><li>Eshelby inclusion</li><li>Crystal plasticity</li>
+    <li>FFT spectral methods</li><li>C / CUDA</li>
+  </ul>
+
+  <h2>Open-source codes</h2>
+  <div class="grid">
+    <article class="card">
+      <img src="https://raw.githubusercontent.com/tariquetpeshawar/diffusion-phase-field-fundamentals/main/docs/figures/spinodal.gif" alt="Spinodal decomposition simulated with the Cahn-Hilliard equation" loading="lazy">
+      <div class="body">
+        <h3>Diffusion and phase-field fundamentals</h3>
+        <p>Explicit, implicit, Crank–Nicolson and spectral diffusion solvers; Allen–Cahn and Cahn–Hilliard phase-field models.</p>
+        <p class="res">Spinodal growth rate within 1 % of theory; mass conserved to 10⁻¹⁴.</p>
+        <a class="btn" href="https://github.com/tariquetpeshawar/diffusion-phase-field-fundamentals">View code →</a>
+      </div>
+    </article>
+    <article class="card">
+      <img src="https://raw.githubusercontent.com/tariquetpeshawar/multiphase-field-grain-growth/main/docs/figures/grain_growth.gif" alt="Multiphase-field grain growth simulation" loading="lazy">
+      <div class="body">
+        <h3>Multiphase-field grain growth</h3>
+        <p>2D multiphase-field model of curvature-driven grain growth, with growth kinetics analysis.</p>
+        <p class="res">von Neumann–Mullins law reproduced within 0.5–5.5 %.</p>
+        <a class="btn" href="https://github.com/tariquetpeshawar/multiphase-field-grain-growth">View code →</a>
+      </div>
+    </article>
+    <article class="card">
+      <img src="https://raw.githubusercontent.com/tariquetpeshawar/elastic-inhomogeneity-solver-3d/main/results/ni_al/stress_profiles.png" alt="Stress around a misfitting precipitate compared with the Eshelby solution" loading="lazy" style="object-fit:contain">
+      <div class="body">
+        <h3>3D elastic inhomogeneity solver</h3>
+        <p>FFT (Moulinec–Suquet) solver for the stress field around a misfitting precipitate in an elastically different matrix.</p>
+        <p class="res">Matches the Eshelby solution within 2.5 %.</p>
+        <a class="btn" href="https://github.com/tariquetpeshawar/elastic-inhomogeneity-solver-3d">View code →</a>
+      </div>
+    </article>
+  </div>
+
+  <footer>© Tariq Ali · Kookmin University, Seoul</footer>
+</main>
+</body>
+</html>

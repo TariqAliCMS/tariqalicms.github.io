@@ -19,7 +19,7 @@
  "address":{"@type":"PostalAddress","addressLocality":"Seoul","addressCountry":"KR"},
  "url":"https://tariquetpeshawar.github.io/",
  "sameAs":["https://github.com/tariquetpeshawar"],
- "knowsAbout":["phase-field modelling","Allen-Cahn","Cahn-Hilliard","grain growth","micro-elasticity","Eshelby inclusion","crystal plasticity","FFT spectral methods","CUDA"]}
+ "knowsAbout":["phase-field modelling","MPI","multi-GPU","Allen-Cahn","Cahn-Hilliard","grain growth","micro-elasticity","Eshelby inclusion","crystal plasticity","FFT spectral methods","CUDA"]}
 </script>
 <style>
 :root{--bg:#fbfbf9;--fg:#1d2329;--mut:#5b6670;--card:#ffffff;--line:#e3e6e8;--acc:#1f5f8b}
@@ -87,6 +87,15 @@ footer{margin-top:48px;color:var(--mut);font-size:.9rem}
       </div>
     </article>
     <article class="card">
+      <img src="https://raw.githubusercontent.com/tariquetpeshawar/phase-field-cuda-mpi/main/docs/figures/ripening.gif" alt="Ostwald ripening of precipitates simulated with a multi-GPU phase-field model" loading="lazy">
+      <div class="body">
+        <h3>Multi-GPU phase-field precipitation (CUDA + MPI)</h3>
+        <p>Phase-field model of precipitate growth and Ostwald ripening, domain-decomposed over MPI ranks with one GPU each.</p>
+        <p class="res">Identical results on 1, 2 and 4 ranks; growth rate within 3 % of exact theory; Gibbs–Thomson within 2.3 %.</p>
+        <a class="btn" href="https://github.com/tariquetpeshawar/phase-field-cuda-mpi">View code →</a>
+      </div>
+    </article>
+    <article class="card">
       <img src="https://raw.githubusercontent.com/tariquetpeshawar/elastic-inhomogeneity-solver-3d/main/results/ni_al/stress_profiles.png" alt="Stress around a misfitting precipitate compared with the Eshelby solution" loading="lazy" style="object-fit:contain">
       <div class="body">
         <h3>3D elastic inhomogeneity solver</h3>
@@ -105,11 +114,11 @@ footer{margin-top:48px;color:var(--mut);font-size:.9rem}
       </div>
     </article>
     <article class="card">
-      <img src="https://raw.githubusercontent.com/tariquetpeshawar/damask-polycrystal-plasticity/main/docs/figures/fig2_stress_and_slip_maps.png" alt="Von Mises stress and accumulated slip maps in a 20-grain polycrystal simulated with DAMASK" loading="lazy" style="object-fit:contain">
+      <img src="https://raw.githubusercontent.com/tariquetpeshawar/damask-polycrystal-plasticity/main/docs/3d/compression/damask_c_3d_stress_movie.gif" alt="3D von Mises stress in a 20-grain polycrystal under compression simulated with DAMASK" loading="lazy" style="object-fit:contain">
       <div class="body">
         <h3>Polycrystal crystal plasticity (DAMASK)</h3>
         <p>Full-field crystal-plasticity simulations of a 20-grain FCC polycrystal in compression, tension and shear.</p>
-        <p class="res">Resolution-converged to 0.04 %; stress and slip maps at 5 % strain.</p>
+        <p class="res">Resolution-converged to 0.04 %; 3D stress, strain and grain animations to 5 % strain.</p>
         <a class="btn" href="https://github.com/tariquetpeshawar/damask-polycrystal-plasticity">View repository →</a>
       </div>
     </article>

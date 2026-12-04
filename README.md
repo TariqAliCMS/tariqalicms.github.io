@@ -1,4 +1,4 @@
-# tariquetpeshawar.github.io
+# tariqalicms.github.io
 
 Personal research page of Tariq Ali (Computational Materials Science Lab, Kookmin University).
-Live at https://tariquetpeshawar.github.io
+Live at https://tariqalicms.github.io

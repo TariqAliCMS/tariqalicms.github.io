@@ -19,7 +19,7 @@
  "address":{"@type":"PostalAddress","addressLocality":"Seoul","addressCountry":"KR"},
  "url":"https://tariqalicms.github.io/",
  "sameAs":["https://github.com/TariqAliCMS"],
- "knowsAbout":["phase-field modelling","MPI","multi-GPU","Allen-Cahn","Cahn-Hilliard","grain growth","micro-elasticity","Eshelby inclusion","crystal plasticity","FFT spectral methods","CUDA"]}
+ "knowsAbout":["phase-field modelling","abnormal grain growth","MPI","multi-GPU","Allen-Cahn","Cahn-Hilliard","grain growth","micro-elasticity","Eshelby inclusion","crystal plasticity","FFT spectral methods","CUDA"]}
 </script>
 <style>
 :root{--bg:#fbfbf9;--fg:#1d2329;--mut:#5b6670;--card:#ffffff;--line:#e3e6e8;--acc:#1f5f8b}
@@ -111,6 +111,15 @@ footer{margin-top:48px;color:var(--mut);font-size:.9rem}
         <p>GPU (CUDA) KKS phase-field model of a coherent precipitate with cubic elastic anisotropy.</p>
         <p class="res">Anisotropy turns the precipitate into a square or a 45° diamond; solute conserved to 8 digits.</p>
         <a class="btn" href="https://github.com/TariqAliCMS/anisotropic-precipitate-shapes">View code →</a>
+      </div>
+    </article>
+    <article class="card">
+      <img src="https://raw.githubusercontent.com/TariqAliCMS/elastic-driven-abnormal-grain-growth/main/docs/figures/critical_strain_map.png" alt="Critical strain for elastic-energy-driven abnormal grain growth versus grain-boundary energy and stiffness ratio" loading="lazy" style="object-fit:contain">
+      <div class="body">
+        <h3>Elastic driving force for abnormal grain growth</h3>
+        <p>Exact analytical criterion for when an elastically soft grain grows abnormally under strain.</p>
+        <p class="res">Closed form matches a numerical Lamé solution to machine precision; critical strain 0.2–0.5 % for typical metals.</p>
+        <a class="btn" href="https://github.com/TariqAliCMS/elastic-driven-abnormal-grain-growth">View code →</a>
       </div>
     </article>
     <article class="card">

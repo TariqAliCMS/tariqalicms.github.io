@@ -88,7 +88,7 @@ footer a{color:var(--mut)}
     <p class="lead">Developing physics-based computational frameworks for predicting microstructure evolution, phase transformations, crystal plasticity, and mechanical behaviour of advanced materials.</p>
     <div class="btns">
       <a class="pri" href="https://github.com/TariqAliCMS"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg> GitHub profile</a>
-      <a class="sec" href="#codes">Browse the codes ↓</a>
+      <a class="sec" href="#codes">Browse the projects ↓</a>
     </div>
   </header>
 
@@ -109,7 +109,7 @@ footer a{color:var(--mut)}
     <div class="area"><h3>Computational thermodynamics</h3><p>Fe–N and Fe–N–C CALPHAD models reproducing all six published invariant reactions within 0.5 K.</p></div>
   </div>
 
-  <h2 id="codes">Open-source codes</h2>
+  <h2 id="codes">Simulation codes</h2>
   <div class="grid">
     <article class="card">
       <img src="images/eshelby_card.png?v=2" alt="3D cut-away of the stress around a misfitting precipitate, with tangential and radial stress profiles compared with the Eshelby solution" loading="lazy" style="object-fit:contain">
@@ -117,25 +117,25 @@ footer a{color:var(--mut)}
         <h3>3D elastic inhomogeneity solver</h3>
         <p>FFT (Moulinec–Suquet) solver for the stress field around a misfitting precipitate in an elastically different matrix.</p>
         <p class="res">Matches the Eshelby solution within 2.5 %.</p>
-        <a class="btn" href="https://github.com/TariqAliCMS/elastic-inhomogeneity-solver-3d">View code →</a>
+        <a class="btn" href="https://github.com/TariqAliCMS/elastic-inhomogeneity-solver-3d">View results →</a>
       </div>
     </article>
     <article class="card">
-      <img src="https://raw.githubusercontent.com/TariqAliCMS/anisotropic-precipitate-shapes/3ce39c23643aa131bfe5962fac3dfce1412573d5/docs/figures/precipitate_growth.gif" alt="Precipitate shapes controlled by elastic anisotropy: square, diamond and circle" loading="lazy" style="object-fit:contain">
+      <img src="https://raw.githubusercontent.com/TariqAliCMS/anisotropic-precipitate-shapes/a33fb76601c1f664558ceae4e79db37fe7024c6c/docs/figures/precipitate_growth.gif" alt="Precipitate shapes controlled by elastic anisotropy: square, diamond and circle" loading="lazy" style="object-fit:contain">
       <div class="body">
         <h3>Anisotropic precipitate shapes</h3>
         <p>GPU (CUDA) KKS phase-field model of a coherent precipitate with cubic elastic anisotropy.</p>
         <p class="res">Anisotropy turns the precipitate into a square or a 45° diamond, and at high supersaturation into a four-armed star; solute conserved to 8 digits.</p>
-        <a class="btn" href="https://github.com/TariqAliCMS/anisotropic-precipitate-shapes">View code →</a>
+        <a class="btn" href="https://github.com/TariqAliCMS/anisotropic-precipitate-shapes">View results →</a>
       </div>
     </article>
     <article class="card">
-      <img src="https://raw.githubusercontent.com/TariqAliCMS/phase-field-cuda-mpi/6240dd67245613bd5ebf8a5475096e4e291e7867/docs/figures/ripening.gif" alt="Ostwald ripening of precipitates simulated with a multi-GPU phase-field model" loading="lazy" style="object-fit:contain">
+      <img src="https://raw.githubusercontent.com/TariqAliCMS/phase-field-cuda-mpi/600841bd97b4960bd083e77d91b2b0410d3b3830/docs/figures/ripening.gif" alt="Ostwald ripening of precipitates simulated with a multi-GPU phase-field model" loading="lazy" style="object-fit:contain">
       <div class="body">
         <h3>Multi-GPU phase-field precipitation (CUDA + MPI)</h3>
         <p>Phase-field model of precipitate growth and Ostwald ripening, domain-decomposed over MPI ranks with one GPU each.</p>
         <p class="res">1.95× speed-up on 2 GPUs (96 % weak-scaling efficiency); 2048² ripening follows LSW ⟨R⟩³ ∝ t; growth within 3 % of exact theory.</p>
-        <a class="btn" href="https://github.com/TariqAliCMS/phase-field-cuda-mpi">View code →</a>
+        <a class="btn" href="https://github.com/TariqAliCMS/phase-field-cuda-mpi">View results →</a>
       </div>
     </article>
     <article class="card">
@@ -144,7 +144,7 @@ footer a{color:var(--mut)}
         <h3>Elastic driving force for abnormal grain growth</h3>
         <p>Exact analytical criterion for when an elastically soft grain grows abnormally under strain.</p>
         <p class="res">Simulated critical strains match the exact Lamé criterion within 1 % over 80 cases.</p>
-        <a class="btn" href="https://github.com/TariqAliCMS/elastic-driven-abnormal-grain-growth">View code →</a>
+        <a class="btn" href="https://github.com/TariqAliCMS/elastic-driven-abnormal-grain-growth">View results →</a>
       </div>
     </article>
     <article class="card">
@@ -162,16 +162,16 @@ footer a{color:var(--mut)}
         <h3>Compression texture of pure aluminium</h3>
         <p>Crystal-plasticity simulation of an aluminium polycrystal compressed 37 %, with pole figures and inverse pole figures.</p>
         <p class="res">Develops the &lt;110&gt; compression fibre (61 % of the volume, 3× random); yield within 5 % of the Taylor estimate.</p>
-        <a class="btn" href="https://github.com/TariqAliCMS/aluminium-compression-texture">View code →</a>
+        <a class="btn" href="https://github.com/TariqAliCMS/aluminium-compression-texture">View results →</a>
       </div>
     </article>
     <article class="card">
-      <img src="https://raw.githubusercontent.com/TariqAliCMS/multiphase-field-grain-growth/b919e14f266ffaff236f2dfd8214a3895deaa25f/docs/figures/grain_growth_512.gif" alt="Multiphase-field grain growth simulation" loading="lazy">
+      <img src="https://raw.githubusercontent.com/TariqAliCMS/multiphase-field-grain-growth/52be3f751b7ad56f77f5e11fb12db859271af87b/docs/figures/grain_growth_512.gif" alt="Multiphase-field grain growth simulation" loading="lazy">
       <div class="body">
         <h3>Multiphase-field grain growth</h3>
         <p>2D multiphase-field model of curvature-driven grain growth, with growth kinetics analysis.</p>
         <p class="res">von Neumann–Mullins law reproduced within 0.5–5.5 %.</p>
-        <a class="btn" href="https://github.com/TariqAliCMS/multiphase-field-grain-growth">View code →</a>
+        <a class="btn" href="https://github.com/TariqAliCMS/multiphase-field-grain-growth">View results →</a>
       </div>
     </article>
     <article class="card">
@@ -180,7 +180,7 @@ footer a{color:var(--mut)}
         <h3>Fe–N and Fe–N–C phase diagrams (CALPHAD)</h3>
         <p>Iron–nitrogen and iron–nitrogen–carbon phase diagrams computed from scratch with CALPHAD sublattice models, for nitriding and nitrocarburising.</p>
         <p class="res">Reproduces all six published invariant reactions within 0.5 K.</p>
-        <a class="btn" href="https://github.com/TariqAliCMS/fe-n-phase-diagram-calphad">View code →</a>
+        <a class="btn" href="https://github.com/TariqAliCMS/fe-n-phase-diagram-calphad">View results →</a>
       </div>
     </article>
     <article class="card">
@@ -189,7 +189,7 @@ footer a{color:var(--mut)}
         <h3>Diffusion and phase-field fundamentals</h3>
         <p>Explicit, implicit, Crank–Nicolson and spectral diffusion solvers; Allen–Cahn, Cahn–Hilliard and coupled Allen–Cahn + Cahn–Hilliard precipitate growth.</p>
         <p class="res">Spinodal growth rate within 1 % of theory; precipitate growth within 0.03 % of the exact Zener solution; mass conserved to 10⁻¹⁵.</p>
-        <a class="btn" href="https://github.com/TariqAliCMS/diffusion-phase-field-fundamentals">View code →</a>
+        <a class="btn" href="https://github.com/TariqAliCMS/diffusion-phase-field-fundamentals">View results →</a>
       </div>
     </article>
     <article class="card">

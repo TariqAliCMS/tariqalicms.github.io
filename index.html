@@ -130,6 +130,15 @@ footer a{color:var(--mut)}
       </div>
     </article>
     <article class="card">
+      <img src="https://raw.githubusercontent.com/TariqAliCMS/ml-elastic-surrogate/462122316c4387851ea4a5f231a1ff2a7110ab7e/figures/fig4_2d_strain_field.png" alt="Strain field around a stiff precipitate computed by the iterative elastic solver and predicted by the neural network, with the difference map" loading="lazy" style="object-fit:contain">
+      <div class="body">
+        <h3>Machine-learning surrogate for the elastic solver</h3>
+        <p>Fourier Neural Operator that replaces the iterative elastic solver inside 2D and 3D KKS phase-field CUDA codes.</p>
+        <p class="res">2.3× faster in 2D and 9× faster in 3D, with the same precipitate size and shape as the solver.</p>
+        <a class="btn" href="https://github.com/TariqAliCMS/ml-elastic-surrogate">View results →</a>
+      </div>
+    </article>
+    <article class="card">
       <img src="https://raw.githubusercontent.com/TariqAliCMS/phase-field-cuda-mpi/600841bd97b4960bd083e77d91b2b0410d3b3830/docs/figures/ripening.gif" alt="Ostwald ripening of precipitates simulated with a multi-GPU phase-field model" loading="lazy" style="object-fit:contain">
       <div class="body">
         <h3>Multi-GPU phase-field precipitation (CUDA + MPI)</h3>

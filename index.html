@@ -105,6 +105,7 @@ footer a{color:var(--mut)}
   <div class="areas" style="grid-template-columns:repeat(auto-fit,minmax(320px,1fr))">
     <div class="area"><h3>Validated FFT micromechanics</h3><p>3D Fourier-spectral solver for misfit stresses in elastically different phases; matches the analytical Eshelby solution within 2.5 %.</p></div>
     <div class="area"><h3>Validated elasto-plasticity</h3><p>FFT J2 plasticity solver for a misfitting precipitate: plastic-zone radius and stresses match the analytical solution within 1 % for perfect, linear and power-law hardening.</p></div>
+    <div class="area"><h3>GPU crystal plasticity</h3><p>My CUDA FFT crystal-plasticity solver (cpfft) reproduces DAMASK within 0.7 % for a 20-grain polycrystal in tension, compression and shear, including lattice rotation.</p></div>
     <div class="area"><h3>Multi-GPU phase-field simulation</h3><p>CUDA + MPI precipitation code: identical results on any number of MPI ranks, 1.95× faster on 2 GPUs than on 1, and growth rate within 3 % of exact theory.</p></div>
     <div class="area"><h3>Elasticity-driven microstructure</h3><p>Critical strains for abnormal grain growth within 1 % of the exact analytical criterion over 80 cases; anisotropy-controlled precipitate shapes.</p></div>
     <div class="area"><h3>Computational thermodynamics</h3><p>Fe–N and Fe–N–C CALPHAD models reproducing all six published invariant reactions within 0.5 K.</p></div>
@@ -169,9 +170,9 @@ footer a{color:var(--mut)}
     <article class="card">
       <img src="https://raw.githubusercontent.com/TariqAliCMS/damask-polycrystal-plasticity/main/docs/3d/compression/damask_c_3d_stress_movie.gif" alt="3D von Mises stress in a 20-grain polycrystal under compression simulated with DAMASK" loading="lazy" style="object-fit:contain">
       <div class="body">
-        <h3>Polycrystal crystal plasticity (DAMASK)</h3>
-        <p>Full-field crystal-plasticity simulations of a 20-grain FCC polycrystal in compression, tension and shear.</p>
-        <p class="res">Resolution-converged to 0.04 %; 3D stress, strain and grain animations to 5 % strain.</p>
+        <h3>Polycrystal crystal plasticity: DAMASK and my GPU solver (cpfft)</h3>
+        <p>Full-field crystal plasticity of a 20-grain FCC polycrystal in compression, tension and shear, with DAMASK and with cpfft, my own CUDA FFT crystal-plasticity solver.</p>
+        <p class="res">cpfft matches DAMASK within 0.7 % in all three load cases, including lattice rotation and texture; 3D stress, strain and grain animations to 5 % strain.</p>
         <a class="btn" href="https://github.com/TariqAliCMS/damask-polycrystal-plasticity">View results →</a>
       </div>
     </article>

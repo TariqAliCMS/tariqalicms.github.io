@@ -104,6 +104,7 @@ footer a{color:var(--mut)}
   <h2 id="highlights">Research highlights</h2>
   <div class="areas" style="grid-template-columns:repeat(auto-fit,minmax(320px,1fr))">
     <div class="area"><h3>Validated FFT micromechanics</h3><p>3D Fourier-spectral solver for misfit stresses in elastically different phases; matches the analytical Eshelby solution within 2.5 %.</p></div>
+    <div class="area"><h3>Validated elasto-plasticity</h3><p>FFT J2 plasticity solver for a misfitting precipitate: plastic-zone radius and stresses match the analytical solution within 1 % for perfect, linear and power-law hardening.</p></div>
     <div class="area"><h3>Multi-GPU phase-field simulation</h3><p>CUDA + MPI precipitation code: identical results on any number of MPI ranks, 1.95× faster on 2 GPUs than on 1, and growth rate within 3 % of exact theory.</p></div>
     <div class="area"><h3>Elasticity-driven microstructure</h3><p>Critical strains for abnormal grain growth within 1 % of the exact analytical criterion over 80 cases; anisotropy-controlled precipitate shapes.</p></div>
     <div class="area"><h3>Computational thermodynamics</h3><p>Fe–N and Fe–N–C CALPHAD models reproducing all six published invariant reactions within 0.5 K.</p></div>
@@ -118,6 +119,15 @@ footer a{color:var(--mut)}
         <p>FFT (Moulinec–Suquet) solver for the stress field around a misfitting precipitate in an elastically different matrix.</p>
         <p class="res">Matches the Eshelby solution within 2.5 %.</p>
         <a class="btn" href="https://github.com/TariqAliCMS/elastic-inhomogeneity-solver-3d">View results →</a>
+      </div>
+    </article>
+    <article class="card">
+      <img src="images/j2_card.png" alt="3D cut-away of the von Mises stress around a misfitting precipitate with the plastic shell, and stress and plastic-strain profiles compared with the analytical solution" loading="lazy" style="object-fit:contain">
+      <div class="body">
+        <h3>J2 plasticity around a misfitting precipitate</h3>
+        <p>3D FFT spectral solver with J2 radial return for perfect plasticity, linear hardening and power-law hardening.</p>
+        <p class="res">Plastic-zone radius 1.525 R vs 1.540 R analytical; stresses within 0.55 % of the yield stress at 512³.</p>
+        <a class="btn" href="https://github.com/TariqAliCMS/j2-plasticity-misfit-precipitate">View results →</a>
       </div>
     </article>
     <article class="card">

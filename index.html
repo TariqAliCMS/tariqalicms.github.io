@@ -141,11 +141,11 @@ footer a{color:var(--mut)}
       </div>
     </article>
     <article class="card">
-      <img src="https://raw.githubusercontent.com/TariqAliCMS/ml-elastic-surrogate/462122316c4387851ea4a5f231a1ff2a7110ab7e/figures/fig4_2d_strain_field.png" alt="Strain field around a stiff precipitate computed by the iterative elastic solver and predicted by the neural network, with the difference map" loading="lazy" style="object-fit:contain">
+      <img src="https://raw.githubusercontent.com/TariqAliCMS/ml-elastic-surrogate/82d0199172560af7bb4b7058a8c341dad689ffe3/figures/fig1_two_precipitates.png" alt="Two coherent precipitates after 3000 steps computed with the iterative elastic solver and with the neural network, with the difference map" loading="lazy" style="object-fit:contain">
       <div class="body">
         <h3>Machine-learning surrogate for the elastic solver</h3>
-        <p>Fourier Neural Operator that replaces the iterative elastic solver inside 2D and 3D KKS phase-field CUDA codes.</p>
-        <p class="res">2.3× faster in 2D and 9× faster in 3D, with the same precipitate size and shape as the solver.</p>
+        <p>Fourier Neural Operator that replaces the iterative elastic solver inside a 3D KKS phase-field CUDA code; one network covers different materials, misfits and several precipitates.</p>
+        <p class="res">About 7× faster (3.5–11×); in 9 of 11 unseen 3D simulations the precipitates match the solver within 1 %.</p>
         <a class="btn" href="https://github.com/TariqAliCMS/ml-elastic-surrogate">View results →</a>
       </div>
     </article>

@@ -141,11 +141,11 @@ footer a{color:var(--mut)}
       </div>
     </article>
     <article class="card">
-      <img src="https://raw.githubusercontent.com/TariqAliCMS/ml-elastic-surrogate/98d3196832fdb596dab2f562f0810c56df872a68/figures/fig1_two_ppt_rdbu.png" alt="Two coherent precipitates after 3000 steps computed with the iterative elastic solver and with the neural network, with the difference map" loading="lazy" style="object-fit:contain">
+      <img src="https://raw.githubusercontent.com/TariqAliCMS/ml-elastic-surrogate/b33a46ea70a0a396fc074fa50ef51f69cad695a5/figures/fig1_single_ppt_rdbu.png" alt="A coherent precipitate after 3000 steps computed with the iterative elastic solver and with the neural network, with the difference map" loading="lazy" style="object-fit:contain">
       <div class="body">
         <h3>Machine-learning surrogate for the elastic solver</h3>
-        <p>Fourier Neural Operator that replaces the iterative elastic solver inside a 3D KKS phase-field CUDA code; one network covers different materials, misfits and several precipitates.</p>
-        <p class="res">About 7× faster (3.5–11.7×); in all 11 unseen 3D simulations the precipitates match the solver within 3 %, in 8 of them within 1 %.</p>
+        <p>Fourier Neural Operator that replaces the iterative elastic solver inside a 3D KKS phase-field CUDA code; one network covers different stiffness, anisotropy and misfit, checked against the analytical Eshelby solution.</p>
+        <p class="res">About 7× faster (3.5–11.7×); in all 10 unseen 3D simulations the precipitate matches the solver within 2.7 %, in 8 of them within 1 %; accuracy drops when elasticity is much stronger than in training.</p>
         <a class="btn" href="https://github.com/TariqAliCMS/ml-elastic-surrogate">View results →</a>
       </div>
     </article>

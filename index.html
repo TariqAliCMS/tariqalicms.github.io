@@ -107,7 +107,7 @@ footer a{color:var(--mut)}
     <div class="area"><h3>GPU crystal plasticity</h3><p>My CUDA FFT crystal-plasticity solver (cpfft) reproduces DAMASK within 0.7 % for a 20-grain polycrystal in tension, compression and shear, in the overall response and in the stress and strain inside every grain.</p></div>
     <div class="area"><h3>Multi-GPU phase-field simulation</h3><p>CUDA + MPI precipitation code: identical results on any number of MPI ranks, 1.95× faster on 2 GPUs than on 1, and growth rate within 3 % of exact theory.</p></div>
     <div class="area"><h3>Elasticity-driven microstructure</h3><p>Critical strains for abnormal grain growth within 1 % of the exact analytical criterion over 80 cases; anisotropy-controlled precipitate shapes.</p></div>
-    <div class="area"><h3>Computational thermodynamics</h3><p>Fe–N CALPHAD Gibbs energies turned into simple fitted free-energy curves: phase boundaries within 0.1 at.% N, invariant reactions within 0.5 K.</p></div>
+    <div class="area"><h3>Computational thermodynamics</h3><p>Fe–N CALPHAD Gibbs energies turned into simple fitted free-energy curves that give the same phase boundaries.</p></div>
   </div>
 
   <h2 id="codes">Simulation codes</h2>
@@ -207,7 +207,7 @@ footer a{color:var(--mut)}
       <div class="body">
         <h3>Fe–N free energies: CALPHAD to fitted curves</h3>
         <p>Gibbs energies of the four Fe–N phases are extracted, the sublattice mixing term is removed, a polynomial is fitted and the mixing term is added back: simple free-energy curves for nitriding and phase-field models.</p>
-        <p class="res">Phase boundaries from the fitted curves within 0.1 at.% N; phase-diagram invariants within 0.5 K.</p>
+        <p class="res">The fitted curves give the same phase boundaries as the full CALPHAD model.</p>
         <a class="btn" href="https://github.com/TariqAliCMS/fe-n-phase-diagram-calphad">View results →</a>
       </div>
     </article>

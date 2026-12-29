@@ -107,7 +107,7 @@ footer a{color:var(--mut)}
     <div class="area"><h3>GPU crystal plasticity</h3><p>My CUDA FFT crystal-plasticity solver (cpfft) reproduces DAMASK within 0.7 % for a 20-grain polycrystal in tension, compression and shear, in the overall response and in the stress and strain inside every grain.</p></div>
     <div class="area"><h3>Multi-GPU phase-field simulation</h3><p>CUDA + MPI precipitation code: identical results on any number of MPI ranks, 1.95× faster on 2 GPUs than on 1, and growth rate within 3 % of exact theory.</p></div>
     <div class="area"><h3>Elasticity-driven microstructure</h3><p>Critical strains for abnormal grain growth within 1 % of the exact analytical criterion over 80 cases; anisotropy-controlled precipitate shapes.</p></div>
-    <div class="area"><h3>Computational thermodynamics</h3><p>Fe–N and Fe–N–C CALPHAD models reproducing all six published invariant reactions within 0.5 K.</p></div>
+    <div class="area"><h3>Computational thermodynamics</h3><p>Fe–N CALPHAD Gibbs energies turned into simple fitted free-energy curves: phase boundaries within 0.1 at.% N, invariant reactions within 0.5 K.</p></div>
   </div>
 
   <h2 id="codes">Simulation codes</h2>
@@ -144,7 +144,7 @@ footer a{color:var(--mut)}
       <div class="body">
         <h3>Machine-learning surrogate for the elastic solver</h3>
         <p>Fourier Neural Operator that replaces the iterative elastic solver inside a 3D KKS phase-field CUDA code; one network covers different stiffness, anisotropy and misfit, checked against the analytical Eshelby solution.</p>
-        <p class="res">About 7× faster (3.5–11.7×); in all 10 unseen 3D simulations the precipitate matches the solver within 2.7 %, in 8 of them within 1 %; accuracy drops when elasticity is much stronger than in training.</p>
+        <p class="res">About 7× faster (3.5–11.7×); in all 10 unseen 3D simulations the precipitate matches the solver within 2.7 %, in 7 of them within 1 %; accuracy drops when elasticity is much stronger than in training.</p>
         <a class="btn" href="https://github.com/TariqAliCMS/ml-elastic-surrogate">View results →</a>
       </div>
     </article>
